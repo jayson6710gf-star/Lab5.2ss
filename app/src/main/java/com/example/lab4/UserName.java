@@ -13,8 +13,6 @@ public class UserName extends User {
         this.Address = Address;
     }
     public void method() {
-        System.out.println("Enter Username" + getName());
-        System.out.println("Enter Username" + getUser());
         System.out.println("Enter password" + getPassword());
         System.out.println("Check accuracy" + getId());
         System.out.println("Enter Address" + getAddress());

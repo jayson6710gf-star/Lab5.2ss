@@ -5,11 +5,13 @@ public class ChackListNote extends Note{
     public ChackListNote() {
 
     }
-    public void addItem(String item) {
+    public String setItem() {
         this.item = item;
+        return "";
     }
-    @Override
-    public void getSummary() {
+
+    public String getSummary() {
         System.out.println("Title : " + getTitle() + " Date : " + createdData + " Item : " + item);
+        return getTitle() + createdData + item;
     }
 }

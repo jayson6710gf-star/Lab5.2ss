@@ -1,15 +1,11 @@
 package com.example.lab4;
 
 public class User {
-    public String name,user,password,id;
+    public String password,id;
     public int data;
+    public String UserName;
+
     void method(){
-    }
-    public String getName (){
-        return name;
-    }
-    public String getUser (){
-        return user;
     }
     public String getPassword (){
         return password;
@@ -17,11 +13,11 @@ public class User {
     public String getId (){
         return id;
     }
-    public  void setName (){
-        this.name = name;
+    public void setUserName(){
+        this.UserName = UserName;
     }
-    public  void setUser (){
-        this.user = user;
+    public String getUserName(){
+        return UserName;
     }
     public  void setPassword (){
         this.password = password;
@@ -29,4 +25,22 @@ public class User {
     public  void setId (){
         this.id = id;
     }
+    public void login() {
+        System.out.println("Login");
+    }
+
+    public void logout() {
+        System.out.println("Logout");
+    }
+
+    public void createNote() {
+        System.out.println("Create Note");
+    }
+
+    public void deleteNote() {
+        System.out.println("Delete Note");
+    }
+
+
 }
+
