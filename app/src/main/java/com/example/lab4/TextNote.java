@@ -9,8 +9,14 @@ public class TextNote extends Note{
         return content;
     }
     //method
-    public String getSummary(){
-        System.out.println(getTitle()+";"+content+":"+createdData+":");
-        return getTitle()+";"+content+":"+createdData+":";
+    public String getSummary() {
+        return "User Name : " + getUser().getUserName()
+                + "\nTitle : " + getTitle()
+                + "\nContent : " + content
+                + "\nCreated Date : " + createdData;
+    }
+
+    public void setCreatedDate(String createdDate) {
+        this.createdData = createdDate;
     }
 }

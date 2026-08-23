@@ -13,8 +13,8 @@ public class User {
     public String getId (){
         return id;
     }
-    public void setUserName(){
-        this.UserName = UserName;
+    public void setUserName(String userName){
+        this.UserName = userName;
     }
     public String getUserName(){
         return UserName;

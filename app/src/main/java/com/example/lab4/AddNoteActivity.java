@@ -16,6 +16,7 @@ import androidx.core.view.WindowInsetsCompat;
 import java.util.Date;
 
 public class AddNoteActivity extends AppCompatActivity {
+    NoteController controller = new NoteController();
     EditText title;
     EditText content;
     EditText UserName;
@@ -57,27 +58,15 @@ public class AddNoteActivity extends AppCompatActivity {
                 String strOfData = new Date().toString();
                 String strOfUser = UserName.getText().toString();
 
-                User user = new User();
-                user.UserName = strOfUser;
+                controller.addTextNote(
+                        strOfUser,
+                        strOfTitle,
+                        strOfContent,
+                        strOfData
+                );
 
-                TextNote note1 = new TextNote();
-                note1.setUser(user);
-                note1.setTitle(strOfTitle);
-                note1.setContent(strOfContent);
-                note1.createdData = strOfData;
+                textView.setText(controller.showNote());
 
-
-                Note note = new Note();
-                note.setSummary(strOfUser);
-                note.setUser(user);
-                note.setSummary(
-                    "UserName :" + note1.getUser().UserName
-                            + "\ntetle :" + note1.getTitle()
-                            + "\ncontent : " + note1.getContent()
-                            + "\ncreated Date :" + note1.createdData);
-
-
-                textView.setText(note.getSummary());
                 }
             });
         }
